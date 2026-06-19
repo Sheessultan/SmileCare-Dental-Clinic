@@ -1,0 +1,16 @@
+export const DOCTOR_NAV = [
+  { to: '/doctor', label: 'Overview', icon: 'fa-chart-line' },
+  { to: '/doctor/appointments', label: 'Appointment Management', icon: 'fa-calendar-check' },
+  { to: '/doctor/patients', label: 'Patient Records', icon: 'fa-users' },
+  { to: '/doctor/packages', label: 'Dental Care Packages', icon: 'fa-box-open' },
+  { to: '/doctor/prescriptions', label: 'Digital Prescription', icon: 'fa-file-prescription' },
+  { to: '/doctor/clinics', label: 'My Clinics', icon: 'fa-hospital' },
+  { to: '/doctor/clinics/new', label: 'Add Clinic', icon: 'fa-plus' },
+  { to: '/doctor/clinic-availability', label: 'Clinic Availability', icon: 'fa-calendar-days' },
+  { to: '/doctor/custom-slots', label: 'Schedule Management', icon: 'fa-calendar-plus' },
+  { to: '/doctor/requests', label: 'Requests', icon: 'fa-inbox' },
+  { to: '/doctor/emergency', label: 'Emergency', icon: 'fa-truck-medical' },
+  { to: '/doctor/notifications', label: 'Notifications', icon: 'fa-bell', notifyKey: true },
+  { to: '/doctor/earnings', label: 'Revenue Analytics', icon: 'fa-indian-rupee-sign' },
+  { to: '/doctor/profile', label: 'Profile', icon: 'fa-user-gear' },
+];
