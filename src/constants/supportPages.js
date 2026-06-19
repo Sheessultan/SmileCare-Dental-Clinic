@@ -1,7 +1,7 @@
 /** Shared content for FAQ, Contact, Cancellation Help */
 
 export const CONTACT_INFO = {
-  email: 'support@smilecare.dental',
+  email: 'support@dental.codewavestudio.space',
   phone: '+91 98765 43210',
   whatsapp: '+919876543210',
   hours: 'Monday - Saturday, 9:00 AM - 9:00 PM IST | Emergency: 24/7',
